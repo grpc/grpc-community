@@ -28,6 +28,7 @@ start date, so the 2026 Steering Committee will not serve a full year.
 
 | Name | Github Handle | Employer | Rationale Link (Optional) |
 |--|--|--|--|
+| Vignesh Babu | [vignesh2208](https://github.com/vignesh2208) | Google | |
 
 ## Procedure
 
