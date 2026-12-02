@@ -28,6 +28,7 @@ start date, so the 2026 Steering Committee will not serve a full year.
 
 | Name | Github Handle | Employer | Rationale Link (Optional) |
 |--|--|--|--|
+| Kevin Nilson | [kevinnilson](https://github.com/kevinnilson) | Google | |
 
 ## Procedure
 
