@@ -28,6 +28,7 @@ start date, so the 2026 Steering Committee will not serve a full year.
 
 | Name | Github Handle | Employer | Rationale Link (Optional) |
 |--|--|--|--|
+| Sreenithi Sridharan | [sreenithi](https://github.com/sreenithi) | Google | |
 
 ## Procedure
 
