@@ -34,6 +34,7 @@ start date, so the 2026 Steering Committee will not serve a full year.
 | Kevin Nilson | [kevinnilson](https://github.com/kevinnilson) | Google | |
 | Vignesh Babu | [vignesh2208](https://github.com/vignesh2208) | Google | |
 | Mark Roth | [markdroth](https://github.com/markdroth) | Google | |
+| Antoine Tollenaere | [atollena](https://github.com/atollena) | Datadog | |
 
 ## Procedure
 
