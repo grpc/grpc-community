@@ -32,6 +32,7 @@ start date, so the 2026 Steering Committee will not serve a full year.
 | Sreenithi Sridharan | [sreenithi](https://github.com/sreenithi) | Google | |
 | Alisha Nanda | [ananda1066](https://github.com/ananda1066) | Google | |
 | Kevin Nilson | [kevinnilson](https://github.com/kevinnilson) | Google | |
+| Vignesh Babu | [vignesh2208](https://github.com/vignesh2208) | Google | |
 
 ## Procedure
 
