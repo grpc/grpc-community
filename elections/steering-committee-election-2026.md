@@ -9,6 +9,7 @@
 - Positions Take Effect: 2026-12-15 12:01AM Pacific
 - Voting form: **Will be sent via email** https://civs1.civs.us/
 - Sample Ballot: Email with subject "Poll: gRPC 2026 test ballot: Best drink" from civs@cornell.edu
+- Current Election Status: Complete
 
 ## Introduction
 
@@ -71,4 +72,29 @@ configure use of Condorcet-IRV to see the actual results.
 
 ## Results
 
-**To be filled in after voting has concluded**
+[CIVS results](https://civs1.civs.us/cgi-bin/results.pl?id=E_3d82cbf4646f7505&q=0&algorithm=runoff)
+
+*tallied results for 8 total ballots*
+
+### Elected Steering Committee
+
+- Mark Roth
+- Vignesh Babu
+- Antoine Tollenaere
+- April Kyle Nassi
+- Alisha Nanda
+- Kevin Nilson
+- Sreenithi Sridharan
+
+### Sum Matrix
+
+| Candidate               |  1 |  2 |  3 |  4 |  5 |  6 |  7 |
+| ----------------------- | -- | -- | -- | -- | -- | -- | -- |
+| 1. Mark Roth            |  - |  5 |  5 |  5 |  5 |  6 |  6 |
+| 2. Vignesh Babu         |  0 |  - |  3 |  3 |  3 |  4 |  3 |
+| 3. Antoine Tollenaere   |  1 |  2 |  - |  3 |  2 |  4 |  3 |
+| 4. April Kyle Nassi     |  1 |  2 |  3 |  - |  3 |  3 |  3 |
+| 5. Alisha Nanda         |  0 |  1 |  3 |  2 |  - |  4 |  2 |
+| 6. Kevin Nilson         |  1 |  2 |  3 |  4 |  2 |  - |  4 |
+| 7. Sreenithi Sridharan  |  0 |  1 |  3 |  3 |  2 |  3 |  - |
+

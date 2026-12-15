@@ -100,13 +100,13 @@ first name):
 
 | Member           | Organization |
 | ---------------- | ------------ |
+| Alisha Nanda | Google |
 | Antoine Tollenaere | Datadog |
 | April Kyle Nassi | Google |
-| Craig Tiller | Google |
-| Jung-Yu (Gina) Yeh | Google |
 | Kevin Nilson | Google |
 | Mark Roth | Google |
-| Nupur Kothari | Google |
+| Sreenithi Sridharan | Google |
+| Vignesh Babu | Google |
 
 ### Decision process
 
